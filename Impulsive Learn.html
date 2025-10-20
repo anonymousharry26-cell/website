@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Impulsive Learn</title>
+  <meta name="description" content="Impulsive Learn - Your Free JEE Coach!!" />
+  <meta name="author" content="Impulsive Learn" />
+  <meta property="og:title" content="Impulsive Learn - Your Free JEE Coach!!" />
+  <meta property="og:description" content="Personalized, free coaching for JEE aspirants with resources, projects, and guidance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="" />
+  <meta property="og:image" content="" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>📘</text></svg>">
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #101737;
+      --text: #e7ebff;
+      --muted: #a7b0d6;
+      --brand: #ff6b6b;
+      --brand-2: #ffd93d;
+      --ring: rgba(255,107,107,0.55);
+      --shadow: 0 10px 30px rgba(10, 15, 35, 0.35);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 15% -10%, rgba(255,107,107,.15), transparent 60%),
+                  radial-gradient(1000px 700px at 120% 10%, rgba(255,217,61,.12), transparent 50%),
+                  var(--bg);
+    }
+
+    .container { max-width: 1100px; margin-inline: auto; padding: 0 20px; }
+    .grid { display: grid; gap: 24px; }
+    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(11,16,32,0.7);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .3px; }
+    .brand-logo { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); box-shadow: var(--shadow); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-weight: 600; transition: color .3s; }
+    nav a:hover { color: var(--text); }
+
+    .hero { padding: 76px 0 46px; text-align: center; }
+    h1 { font-size: clamp(36px, 5vw, 56px); margin: 14px 0; line-height: 1.05; }
+    .lead { font-size: clamp(16px, 2.2vw, 20px); color: var(--muted); max-width: 60ch; margin-inline: auto; }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 24px; justify-content: center; }
+    .btn { appearance: none; border: none; cursor: pointer; padding: 12px 18px; border-radius: 12px; font-weight: 700; transition: all .25s ease; }
+    .btn-primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #06121a; box-shadow: var(--shadow); }
+    .btn-outline { background: transparent; border: 1px solid rgba(255,255,255,0.15); color: var(--text); }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(0,0,0,.3); }
+    .btn:active { transform: scale(.95); }
+
+    section { padding: 64px 0; }
+    .section-title { font-size: clamp(28px, 4vw, 40px); margin: 0 0 8px; text-align: center; }
+    .section-sub { color: var(--muted); margin: 0 0 24px; text-align: center; }
+
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); transition: transform .3s ease, box-shadow .3s ease; }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 16px 30px rgba(0,0,0,.4); }
+
+    footer { border-top: 1px solid rgba(255,255,255,0.06); padding: 36px 0; color: var(--muted); text-align: center; }
+
+    #quote-box { text-align:center; font-style: italic; font-size:1.2em; max-width:700px; margin:0 auto; transition:opacity .8s; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-logo" aria-hidden="true">📘</span>
+        <span>Impulsive Learn</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#resources">Resources</a>
+        <a href="#dpp">DPPs</a>
+        <a href="#syllabus">Syllabus</a>
+        <a href="#todo">To-Do</a>
+        <a href="#pomodoro">Pomodoro</a>
+        <a href="#quotes">Motivation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>Your Free JEE Coach!!</h1>
+        <p class="lead">Prepare for JEE effectively with free coaching, resources, and guidance tailored to students like you.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#resources">Explore Resources</a>
+          <a class="btn btn-outline" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Impulsive Learn</h2>
+        <p class="section-sub">We provide free mentorship, study plans, and interactive lessons for JEE aspirants across India.</p>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="container">
+        <h2 class="section-title">Resources</h2>
+        <p class="section-sub">Notes, mock tests, and strategies to help you crack JEE with confidence.</p>
+        <div class="grid two">
+          <div class="card">
+            <h3>📚 Study Material</h3>
+            <p>Comprehensive notes and topic-wise breakdowns prepared by experts.</p>
+          </div>
+          <div class="card">
+            <h3>📝 Mock Tests</h3>
+            <p>Timed practice tests to simulate the real JEE exam experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dpp">
+      <div class="container">
+        <h2 class="section-title">Daily Practice Problems (DPPs)</h2>
+        <p class="section-sub">Take 20-question MCQ tests for each subject with a 20-minute timer.</p>
+        <div id="dpp-section" class="grid two"></div>
+      </div>
+    </section>
+
+    <section id="syllabus">
+      <div class="container">
+        <h2 class="section-title">Syllabus Tracker</h2>
+        <p class="section-sub">Mark completed topics to stay on track.</p>
+        <div id="syllabus-list" class="card"></div>
+        <div style="margin-top:10px; text-align:center;">
+          <progress id="syllabus-progress" value="0" max="100" style="width:100%; height:20px;"></progress>
+        </div>
+      </div>
+    </section>
+
+    <section id="todo">
+      <div class="container">
+        <h2 class="section-title">To-Do List</h2>
+        <p class="section-sub">Organize your daily study tasks.</p>
+        <div class="card">
+          <input id="todo-input" placeholder="New task..." style="width:80%; padding:8px; border-radius:8px;" />
+          <button class="btn btn-primary" onclick="addTodo()">Add</button>
+          <ul id="todo-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pomodoro">
+      <div class="container">
+        <h2 class="section-title">Pomodoro Timer</h2>
+        <p class="section-sub">Stay focused with 25-minute sessions and 5-minute breaks.</p>
+        <div class="card" style="text-align:center;">
+          <h3 id="timer">25:00</h3>
+          <button class="btn btn-primary" onclick="startPomodoro()">Start</button>
+          <button class="btn btn-outline" onclick="pausePomodoro()">Pause</button>
+          <button class="btn btn-outline" onclick="resetPomodoro()">Reset</button>
+          <p>Sessions Completed: <span id="sessions">0</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quotes">
+      <div class="container">
+        <h2 class="section-title">Motivational Quotes</h2>
+        <p class="section-sub">Keep your spirit high during your preparation.</p>
+        <div id="quote-box" class="card">Loading quote...</div>
+        <div style="text-align:center; margin-top:12px;">
+          <button class="btn btn-outline" onclick="nextQuote()">Next Quote</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-sub">Reach out to us for mentorship or queries.</p>
+        <form class="card" method="post" action="#" onsubmit="return submitContact(event)">
+          <label>
+            <span>Name</span><br />
+            <input name="name" required placeholder="Your name" style="width:100%; padding:12px 14px; border-radius:10px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); color:var(--text);" />
+          </label><br />
+          <label>
+            <span>Email</span><br />
+            <input name="email" type="email" required placeholder="you@email.com" style="width:100%; padding:12px 14px; border-radius:10px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); color:var(--text);" />
+          </label><br />
+          <label>
+            <span>Message</span><br />
+            <textarea name="message" rows="5" required placeholder="How can we help?" style="width:100%; padding:12px 14px; border-radius:10px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); color:var(--text);"></textarea>
+          </label><br />
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p id="form-status" class="muted" role="status" aria-live="polite" style="margin-top:8px"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Impulsive Learn</strong><br />
+      <span class="muted">© <span id="year"></span> All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function submitContact(e){
+      e.preventDefault();
+      const form = e.target;
+      const data = Object.fromEntries(new FormData(form).entries());
+      const status = document.getElementById('form-status');
+      status.textContent = 'Thanks, ' + data.name + '! We\'ll reach out to you soon.';
+      form.reset();
+      return false;
+    }
+
+    // Motivational Quotes
+    const quotes = [
+      "Success is the sum of small efforts, repeated day in and day out.",
+      "Don’t watch the clock; do what it does. Keep going.",
+      "The harder you work for something, the greater you’ll feel when you achieve it.",
+      "Push yourself, because no one else is going to do it for you.",
+      "Great things never come from comfort zones.",
+      "Dream it. Wish it. Do it.",
+      "Doubt kills more dreams than failure ever will."
+    ];
+    let quoteIndex = 0;
+    const quoteBox = document.getElementById('quote-box');
+
+    function showQuote(){
+      quoteBox.style.opacity = 0;
+      setTimeout(()=>{
+        quoteBox.textContent = quotes[quoteIndex];
+        quoteBox.style.opacity = 1;
+      },400);
+    }
+    function nextQuote(){
+      quoteIndex = (quoteIndex + 1) % quotes.length;
+      showQuote();
+    }
+    setInterval(nextQuote, 10000);
+    showQuote();
+
+    // TODO List
+    let todos = JSON.parse(localStorage.getItem('todos')||'[]');
+    function renderTodos(){
+      const list=document.getElementById('todo-list');
+      list.innerHTML='';
+      todos.forEach((t,i)=>{
+        const li=document.createElement('li');
+        li.textContent=t;
+        li.style.margin='6px 0';
+        li.onclick=()=>{todos.splice(i,1);saveTodos();};
+        list.appendChild(li);
+      });
+    }
+    function addTodo(){
+      const input=document.getElementById('todo-input');
+      if(input.value.trim()!==''){todos.push(input.value.trim());saveTodos();input.value='';}
+    }
+    function saveTodos(){localStorage.setItem('todos',JSON.stringify(todos));renderTodos();}
+    renderTodos();
+
+    // Pomodoro
+    let timerInterval, timeLeft=1500, isRunning=false, sessions=0;
+    const timerEl=document.getElementById('timer');
+    function updateTimer(){let m=Math.floor(timeLeft/60),s=timeLeft%60;timerEl.textContent=`${m}:${s.toString().padStart(2,'0')}`;}
+    function startPomodoro(){if(!isRunning){isRunning=true;timerInterval=setInterval(()=>{timeLeft--;updateTimer();if(timeLeft<=0){clearInterval(timerInterval);isRunning=false;sessions++;document.getElementById('sessions').textContent=sessions;timeLeft=(sessions%2==0)?1500:300;updateTimer();}},1000);}}
+    function pausePomodoro(){clearInterval(timerInterval);isRunning=false;}
+    function resetPomodoro(){clearInterval(timerInterval);isRunning=false;timeLeft=1500;updateTimer();}
+    updateTimer();
